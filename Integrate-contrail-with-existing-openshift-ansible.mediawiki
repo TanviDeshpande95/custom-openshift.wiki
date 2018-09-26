@@ -1,0 +1,14 @@
+
+1. Move your existing openshift-ansible to /home
+   > mv /<your openshift-ansible> /home
+
+2. Go the /home directory and clone custom-openshift here:
+   > git clone https://github.com/TanviDeshpande95/custom-openshift.git
+
+3. Navigate to the folder containing the playbooks
+   > cd custom-openshift/ose/playbooks/
+
+4. Run the ansible playbook
+  > ansible-playbook integrate.yaml
+
+   
