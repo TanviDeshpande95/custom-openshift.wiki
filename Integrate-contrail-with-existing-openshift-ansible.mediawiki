@@ -3,6 +3,7 @@
    > mv /<your openshift-ansible> /home
 
 2. Go the /home directory and clone custom-openshift here:
+   > cd /home
    > git clone https://github.com/TanviDeshpande95/custom-openshift.git
 
 3. Navigate to the folder containing the playbooks
