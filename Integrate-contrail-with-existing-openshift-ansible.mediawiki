@@ -12,4 +12,6 @@
 4. Run the ansible playbook
   > ansible-playbook integrate.yaml
 
-   
+5. When prompted to enter directory, enter this:
+  >  Enter directory where you have your openshift-ansible: /home/openshift-ansible
+  >  Enter directory where you want to place openshift-ansible-contrail: /tmp/contrail ( This can be customized)
