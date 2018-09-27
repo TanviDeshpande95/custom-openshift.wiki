@@ -8,7 +8,7 @@ Disclaimer2: > This is document enlist steps for fresh deployments of OSE3.9 wit
 
 Disclaimer3: This document is validated for Ansible version ansible 2.6.4 and python version=2.7.5
 
-Disclaimer4: This document assumes that you have openshift-ansible installed on your system. To install openshift-ansible, it is available here: [openshift-ansible](https://github.com/openshift/openshift-ansible.git -b release-3.9)
+Disclaimer4: This document assumes that you have openshift-ansible-3.9 installed on your system.
 
 
 Now, follow these steps to integrate contrail with your existing openshift-ansible.
