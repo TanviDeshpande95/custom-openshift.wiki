@@ -43,7 +43,8 @@ Now, follow these steps to integrate contrail with your existing openshift-ansib
 7. Update the ose-pre-requisite file (Add all the contrail pre-req to the ose-prerequisite file) 
    
    **This step needs to be done manually.**
-   > ---
+> 
+---
 - hosts: localhost
   tasks:
   - name: check ansible version for ansible == 2.5.2
@@ -102,4 +103,5 @@ Now, follow these steps to integrate contrail with your existing openshift-ansib
     service: name=docker state=started
 
   - name: Start Ntp Service
-    service: name=ntpd state=started> 
+    service: name=ntpd state=started
+
