@@ -39,6 +39,3 @@ Now, follow these steps to integrate contrail with your existing openshift-ansib
    * Similarly, adds some config to openshift-ansible/playbooks/openshift-node/private/additional_config.yml for 
      contrail_node
    * Updates the ose-intall (Openshift Inventory to include contrail Parameters for installation)
-
-
-   
