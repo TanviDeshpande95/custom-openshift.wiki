@@ -33,6 +33,7 @@ Now, follow these steps to integrate contrail with your existing openshift-ansib
   >  Enter path to place openshift-ansible-contrail: /tmp/contrail ( This can be customized)
 
 6. The ansible playbook does the following things:
+   * Git clones Openshift 3.9 Deployer from the Juniper git repo to directory you specify.
    * Copies the contrail_master and contrail_node roles folder to your openshift-ansible roles folder.
    * Adds a patch of code to openshift-ansible/playbooks/openshift-master/private/config.yml to ensure   
      contrail_master gets executed.
