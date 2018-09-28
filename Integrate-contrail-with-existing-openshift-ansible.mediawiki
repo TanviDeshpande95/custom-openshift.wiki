@@ -4,7 +4,7 @@ Pre-requisites:
 
 Disclaimer1 : This document is validated for OSE3.9 and will not work for other OSE version. Please contact the author incase you need support for other OSE versions
 
-Disclaimer2: > This is document enlist steps for fresh deployments of OSE3.9 with contrail.
+Disclaimer2: > This document enlists steps for fresh deployments of OSE3.9 with contrail.
 
 Disclaimer3: This document is validated for Ansible version ansible 2.6.4 and python version=2.7.5
 
