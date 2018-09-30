@@ -104,3 +104,18 @@ Now, follow these steps to integrate contrail with your existing openshift-ansib
   - name: Start Ntp Service
     service: name=ntpd state=started
 ```
+8.Modify Contrail parameters according to your requirements in the ose-install file.
+For example:
+     ```contrail_version=5.0.1
+     contrail_container_tag=5.0.1-0.214-ocata
+     #contrail_registry_insecure=true
+     contrail_registry=hub.juniper.net/contrail
+     # Username /Password for private Docker registeries
+     contrail_registry_username=JNPR-FieldUser
+     contrail_registry_password=E6Ti-V_GhU0yH#umLanQ
+     # Below option presides over contrail masters if set
+     #vrouter_physical_interface=ens160
+     contrail_vip=10.10.10.10
+     vrouter_gateway=10.10.10.1
+     #docker_version=1.13.1```
+ Edit these parameters before starting openshift-ansible deployment.
