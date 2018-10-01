@@ -13,8 +13,8 @@ Disclaimer4: This document assumes that you have openshift-ansible-3.9 installed
 
 Now, follow these steps to integrate contrail with your existing openshift-ansible.
 
-1. Move your existing openshift-ansible to /home (Currently the repositories need to be in the /home directory by 
-    design. Will be fixed soon, for flexibility.)
+1. Move your existing openshift-ansible to /home 
+  
    > mv /<your openshift-ansible> /home
    For example, if openshift-ansible is in /root 
    > mv /root/openshift-ansible /home
@@ -23,6 +23,8 @@ Now, follow these steps to integrate contrail with your existing openshift-ansib
    > cd /home
    > git clone https://github.com/TanviDeshpande95/custom-openshift.git
 
+   Note: Currently, the repositories need to be in the /home directory by design. Will be fixed soon for more 
+   flexibility.
 3. Navigate to the folder containing the playbooks
    > cd custom-openshift/ose/playbooks/
 
