@@ -13,7 +13,8 @@ Disclaimer4: This document assumes that you have openshift-ansible-3.9 installed
 
 Now, follow these steps to integrate contrail with your existing openshift-ansible.
 
-1. Move your existing openshift-ansible to /home
+1. Move your existing openshift-ansible to /home (Currently the repositories need to be in the /home directory by 
+    design. Will be fixed soon, for flexibility.)
    > mv /<your openshift-ansible> /home
    For example, if openshift-ansible is in /root 
    > mv /root/openshift-ansible /home
